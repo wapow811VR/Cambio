@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cambio Online</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Cambio Online</h1>
+      <section class="panel">
+        <input id="name" placeholder="Your name" />
+        <input id="room" placeholder="Room code" />
+        <button id="create">Create Room</button>
+        <button id="join">Join Room</button>
+        <button id="start">Start Game</button>
+      </section>
+
+      <section class="panel actions">
+        <button data-action="draw">Draw deck</button>
+        <button data-action="take-discard">Take discard</button>
+        <button data-action="discard-drawn">Discard drawn</button>
+        <button data-action="swap-drawn">Swap drawn into slot 0</button>
+        <button data-action="call-cambio">Call CAMBIO</button>
+      </section>
+
+      <section class="grid">
+        <div>
+          <h2>Players</h2>
+          <div id="players"></div>
+        </div>
+        <div>
+          <h2>State</h2>
+          <pre id="state"></pre>
+          <h3>Logs</h3>
+          <ul id="logs"></ul>
+        </div>
+      </section>
+      <p id="message"></p>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
